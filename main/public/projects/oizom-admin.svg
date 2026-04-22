@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Oizom Admin preview">
+  <defs>
+    <radialGradient id="bgA" cx="20%" cy="80%" r="80%">
+      <stop offset="0%" stop-color="#151412"/>
+      <stop offset="100%" stop-color="#080807"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bgA)"/>
+  <g fill="none" stroke="rgba(242,237,228,0.05)" stroke-width="1">
+    <path d="M60 60 H1140"/>
+    <path d="M60 840 H1140"/>
+    <path d="M60 60 V840"/>
+    <path d="M1140 60 V840"/>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#8a857d" font-size="13" letter-spacing="2.5">
+    <text x="90" y="110">03 / OIZOM ADMIN</text>
+    <text x="1110" y="110" text-anchor="end">INTERNAL</text>
+  </g>
+  <text x="90" y="360" fill="#f2ede4" font-family="Inter, ui-sans-serif, system-ui" font-size="105" font-weight="500" letter-spacing="-4">Admin Console</text>
+  <text x="93" y="415" fill="#c9a876" font-family="Instrument Serif, Times, serif" font-style="italic" font-size="30" font-weight="400">fleet · configuration · ops</text>
+
+  <g stroke="rgba(242,237,228,0.14)" stroke-width="1" fill="rgba(242,237,228,0.02)">
+    <rect x="90"  y="510" width="320" height="180" rx="4"/>
+    <rect x="440" y="510" width="320" height="180" rx="4"/>
+    <rect x="790" y="510" width="320" height="180" rx="4"/>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#8a857d" font-size="12" letter-spacing="2.5">
+    <text x="110" y="545">DEVICES</text>
+    <text x="460" y="545">FIRMWARE</text>
+    <text x="810" y="545">ORGS</text>
+  </g>
+  <g font-family="Inter, ui-sans-serif, system-ui" fill="#f2ede4" font-size="54" font-weight="500" letter-spacing="-2">
+    <text x="110" y="630">1,248</text>
+    <text x="460" y="630">v4.2.1</text>
+    <text x="810" y="630">96</text>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#c9a876" font-size="11" letter-spacing="2">
+    <text x="110" y="670">↑ 12 THIS WEEK</text>
+    <text x="460" y="670">LATEST</text>
+    <text x="810" y="670">ACTIVE</text>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#8a857d" font-size="13" letter-spacing="2">
+    <text x="90" y="810">ADMIN.OIZOM.COM</text>
+    <text x="1110" y="810" text-anchor="end">↗ VISIT</text>
+  </g>
+</svg>

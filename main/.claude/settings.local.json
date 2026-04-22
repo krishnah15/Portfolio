@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "WebFetch(domain:outlined-template.framer.website)",
+      "Bash(curl -s http://localhost:3003/)",
+      "Read(//tmp/**)"
+    ]
+  }
+}
